@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Samsung_Camera/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Samsung_Camera/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Samsung_Camera/"><img src="https://hits.sh/github.com/smartworldarafath/Samsung_Camera.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Samsung_Camera/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Samsung_Camera.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Samsung_Camera/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Samsung_Camera?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
